@@ -1,0 +1,11 @@
+FirstName: Edrian
+MiddleName: Cortina
+LastName: Prones
+Age: 20
+Birthdate: December 7, 2004
+Birth Of Place: Espina Ext., Surigao City
+Religion: Born Again Christian
+Father's Name: Jobert Etom
+Occupation: Farmer/Fisherman
+Mother's Name: Dionilyn Cortina Prones
+Occupation: Housewife
